@@ -10,7 +10,7 @@ redirect_from:
 
 I am a Ph.D. student in Statistics at Northwestern University. My research develops evaluation and modeling systems for multimodal large language models, sparse video understanding, and AI for science. I am especially interested in turning model failures into measurable diagnostics and interventions, including video-language reasoning, physical plausibility for video generation, benchmark construction, tabular learning, sparse Hopfield memory, and reinforcement learning for scientific control.
 
-Before starting my Ph.D., I received an M.S. in Computer Science from Northwestern University and a B.S. in Data Analytics from The Ohio State University. I am a research assistant at Northwestern and a research collaborator with Dolby Laboratories.
+Before starting my Ph.D., I received an M.S. in Computer Science from Northwestern University and a B.S. in Data Analytics from The Ohio State University.
 
 Selected Publications
 ======
