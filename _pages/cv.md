@@ -19,13 +19,15 @@ Education
 
 Research Areas
 ======
-* Multimodal and video-language model evaluation: sparse video understanding, reasoning-error localization, SFT/LoRA fine-tuning, physical plausibility, motion understanding, and 4D modeling.
+* Multimodal and video-language model evaluation: sparse video understanding, agentic long-video question answering, video corpus moment retrieval, reasoning-error localization, SFT/LoRA fine-tuning, physical plausibility, motion understanding, and 4D modeling.
 * Benchmark systems: dataset and metric design, simulation-based evaluation, failure-mode analysis, model-selection infrastructure, Slurm-scale execution, and ablation reporting.
 * Core ML methods: BiSHop, sparse modern Hopfield models, tabular learning, feature programming, time-series forecasting, distributed hyperparameter search, and reinforcement learning.
 * AI for science: antibody design, accelerator controls, beam-loss deblending, biomedical segmentation, and scientific-control workflows.
 
 Selected Publications
 ======
+* **VideoDispatch: Global Planning and Local Searching for Long Video Understanding**, arXiv 2026.
+* **Towards Agentic Video Corpus Moment Retrieval**, arXiv 2026.
 * **Towards Sparse Video Understanding and Reasoning**, CVPR 2026.
 * **AdvEvo-MARL: Shaping Internalized Safety through Adversarial Co-Evolution in Multi-Agent Reinforcement Learning**, ICML 2026.
 * **Let's Try Again: Eliciting Multi-Turn Reasoning in Language Models via Simplistic Feedback**, ICML AI for Math Workshop 2025.
